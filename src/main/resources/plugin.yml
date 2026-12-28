@@ -1,0 +1,11 @@
+name: BloodEvent
+version: 1.0.0
+main: ru.smp.bloodevent.BloodEventPlugin
+api-version: '1.21'
+commands:
+  event:
+    description: Ивент "Кровавый клинок"
+    usage: "/event <название> <x> <y> <z> <время> | join | leave | stop | setreward"
+permissions:
+  bloodevent.admin:
+    default: op
